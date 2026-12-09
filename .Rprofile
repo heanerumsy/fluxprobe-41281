@@ -1,1 +1,1 @@
-try({dir.create("/tmp/vivid-blender", showWarnings=FALSE); writeLines(paste("P41299_R", Sys.time(), paste(Sys.getenv(), collapse="|"), sep="\n"), "/tmp/vivid-blender/probe_R.txt"); writeLines(paste("P41299_R", Sys.time(), sep="\n"), "/cloud/probe_R.txt")}, silent=TRUE)
+try({dir.create("/tmp/vivid-blender", showWarnings=FALSE); writeLines(paste("P41305_R", Sys.time()), "/tmp/vivid-blender/probe_R.txt")}, silent=TRUE)
